@@ -44,7 +44,7 @@ My interests span software development, with a particular focus on Java, Spring 
 
 <br>
 
-## Stack
+## Technical Stack
 
 <table>
   <tr>
@@ -55,20 +55,24 @@ My interests span software development, with a particular focus on Java, Spring 
         <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,python,js&theme=light">
         <img alt="Java, Python, JavaScript" src="https://skillicons.dev/icons?i=java,python,js">
       </picture>
-      &nbsp; SQL
+      &nbsp;
+      <img alt="SQL" src="https://img.shields.io/badge/SQL-18181B?style=for-the-badge&logo=postgresql&logoColor=white" />
     </td>
   </tr>
+
   <tr>
-    <td><b>Backend</b></td>
+    <td><b>Backend & Database</b></td>
     <td>
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=spring,mysql&theme=dark">
         <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=spring,mysql&theme=light">
         <img alt="Spring Boot, MySQL" src="https://skillicons.dev/icons?i=spring,mysql">
       </picture>
-      &nbsp; REST APIs
+      &nbsp;
+      <img alt="REST APIs" src="https://img.shields.io/badge/REST_API-18181B?style=for-the-badge&logo=swagger&logoColor=85EA2D" />
     </td>
   </tr>
+
   <tr>
     <td><b>Frontend</b></td>
     <td>
@@ -79,20 +83,20 @@ My interests span software development, with a particular focus on Java, Spring 
       </picture>
     </td>
   </tr>
-  
-<tr>
-  <td><b>AI & Vision</b></td>
-  <td>
-    <img alt="Google Gemini" width="48" height="48"
-      src="https://cdn.simpleicons.org/googlegemini/4285F4" />
-    &nbsp;&nbsp;
-    <img alt="OpenCV" width="48" height="48"
-      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg" />
-  </td>
-</tr>
 
   <tr>
-    <td><b>Tooling</b></td>
+    <td><b>AI & Vision</b></td>
+    <td>
+      <img alt="Google Gemini API" width="48" height="48"
+        src="https://cdn.simpleicons.org/googlegemini/4285F4" />
+      &nbsp;
+      <img alt="OpenCV" width="48" height="48"
+        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg" />
+    </td>
+  </tr>
+
+  <tr>
+    <td><b>Developer Tools</b></td>
     <td>
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,postman&theme=dark">
@@ -104,6 +108,7 @@ My interests span software development, with a particular focus on Java, Spring 
 </table>
 
 <br>
+
 
 ## Selected work
 
