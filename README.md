@@ -4,10 +4,10 @@
 
 <h1>Kathiresan K</h1>
 
-<h3>Backend engineer in the making. Java, Spring Boot, and systems that do real work.</h3>
+<h3>Java & Backend Development | Full-Stack Engineering | Applied AI</h3>
 
 <p>
-  Computer Science and Engineering (IoT) &nbsp;·&nbsp; Saveetha Engineering College &nbsp;·&nbsp; Class of 2027
+  Computer Science and Engineering (IoT) &nbsp;·&nbsp; Saveetha Engineering College &nbsp;·&nbsp; Graduating in 2027
 </p>
 
 <p>
@@ -38,10 +38,9 @@ public record Developer(String name, String focus, String[] alsoBuilding, int gr
 <br>
 
 ## About
+I'm curious about how things work, especially the logic and systems behind the software we use every day. I enjoy breaking down problems, exploring different approaches, and turning ideas into functional applications.
 
-I like backend work because the decisions are visible in how the product behaves: how a request is authenticated, how data is shaped, what happens when something goes wrong. I build with Java and Spring Boot, and I care about getting the structure right before adding features.
-
-On top of that foundation I work with the Gemini API and OpenCV when a problem benefits from some intelligence, whether that's guiding a user through a situation or checking a claim against the evidence behind it.
+My interests span software development, with a particular focus on Java, Spring Boot, and AI integration. I'm constantly exploring new technologies and looking for ways to apply what I learn through hands-on projects.
 
 <br>
 
@@ -80,16 +79,18 @@ On top of that foundation I work with the Gemini API and OpenCV when a problem b
       </picture>
     </td>
   </tr>
-  <tr>
-    <td><b>AI and Vision</b></td>
-    <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=gemini,opencv&theme=dark">
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=gemini,opencv&theme=light">
-        <img alt="Google Gemini API, OpenCV" src="https://skillicons.dev/icons?i=gemini,opencv">
-      </picture>
-    </td>
-  </tr>
+  
+<tr>
+  <td><b>AI & Vision</b></td>
+  <td>
+    <img alt="Google Gemini" width="48" height="48"
+      src="https://cdn.simpleicons.org/googlegemini/4285F4" />
+    &nbsp;&nbsp;
+    <img alt="OpenCV" width="48" height="48"
+      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg" />
+  </td>
+</tr>
+
   <tr>
     <td><b>Tooling</b></td>
     <td>
@@ -157,28 +158,8 @@ On top of that foundation I work with the Gemini API and OpenCV when a problem b
 
 <br>
 
-## On GitHub
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=K-Kathiresan&show_icons=true&hide_border=true&theme=transparent&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&include_all_commits=true&count_private=true">
-        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=K-Kathiresan&show_icons=true&hide_border=true&theme=transparent&title_color=0969da&text_color=24292f&icon_color=0969da&include_all_commits=true&count_private=true">
-        <img alt="GitHub statistics for K-Kathiresan" src="https://github-readme-stats.vercel.app/api?username=K-Kathiresan&show_icons=true&hide_border=true&theme=transparent&include_all_commits=true&count_private=true">
-      </picture>
-    </td>
-    <td width="50%" align="center">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=K-Kathiresan&layout=compact&hide_border=true&theme=transparent&title_color=58a6ff&text_color=c9d1d9&langs_count=6">
-        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=K-Kathiresan&layout=compact&hide_border=true&theme=transparent&title_color=0969da&text_color=24292f&langs_count=6">
-        <img alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=K-Kathiresan&layout=compact&hide_border=true&theme=transparent&langs_count=6">
-      </picture>
-    </td>
-  </tr>
-</table>
 
-<br>
 
 <div align="center">
 
