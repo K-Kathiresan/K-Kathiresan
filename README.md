@@ -1,124 +1,195 @@
+<div align="center">
 
-<h1 align="center">Kathiresan K</h1>
+<br>
 
-<p align="center">
-  <b>Java & Backend Development | Full-Stack Development | Applied AI</b>
+<h1>Kathiresan K</h1>
+
+<h3>Backend engineer in the making. Java, Spring Boot, and systems that do real work.</h3>
+
+<p>
+  Computer Science and Engineering (IoT) &nbsp;·&nbsp; Saveetha Engineering College &nbsp;·&nbsp; Class of 2027
 </p>
 
-<p align="center">
-  Computer Science Undergraduate · Class of 2027
+<p>
+  <a href="https://linkedin.com/in/kathiresan-k-05047a2b2"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://leetcode.com/u/K_Kathiresan/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"></a>
+  <a href="mailto:kathiresankandan29@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://github.com/K-Kathiresan"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
 </p>
 
-<p align="center">
-  <a href="https://linkedin.com/in/kathiresan-k-05047a2b2">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://leetcode.com/u/K_Kathiresan/">
-    <img src="https://img.shields.io/badge/LeetCode-18181B?style=flat-square&logo=leetcode&logoColor=FFA116" />
-  </a>
-  <a href="mailto:kathiresankandan29@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-18181B?style=flat-square&logo=gmail&logoColor=EA4335" />
-  </a>
-  <a href="https://github.com/K-Kathiresan">
-    <img src="https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=white" />
-  </a>
-</p>
+</div>
 
----
+<br>
+
+```java
+public record Developer(String name, String focus, String[] alsoBuilding, int graduating) {
+
+    public static Developer kathiresan() {
+        return new Developer(
+            "Kathiresan K",
+            "Java, backend engineering, full-stack development",
+            new String[] { "AI integration", "intelligent software systems" },
+            2027
+        );
+    }
+}
+```
+
+<br>
 
 ## About
 
-I'm a Computer Science undergraduate at Saveetha Engineering College with a strong interest in software engineering, particularly Java and backend development.
+I like backend work because the decisions are visible in how the product behaves: how a request is authenticated, how data is shaped, what happens when something goes wrong. I build with Java and Spring Boot, and I care about getting the structure right before adding features.
 
-I enjoy turning ideas into functional applications, working with APIs, designing backend logic and exploring how AI can enhance conventional software systems.
+On top of that foundation I work with the Gemini API and OpenCV when a problem benefits from some intelligence, whether that's guiding a user through a situation or checking a claim against the evidence behind it.
 
-- **Currently building:** resQ — an AI-assisted animal rescue platform.
-- **Currently exploring:** Backend architecture and applied AI.
-- **Open to:** Software development and Java developer internships.
+<br>
 
-## Technical Stack
+## Stack
 
 <table>
   <tr>
-    <td><b>Languages</b></td>
+    <td width="150"><b>Languages</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=java,python,js&theme=dark" />
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,python,js&theme=dark">
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,python,js&theme=light">
+        <img alt="Java, Python, JavaScript" src="https://skillicons.dev/icons?i=java,python,js">
+      </picture>
+      &nbsp; SQL
     </td>
   </tr>
   <tr>
-    <td><b>Backend & Database</b></td>
+    <td><b>Backend</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=spring,mysql&theme=dark" />
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=spring,mysql&theme=dark">
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=spring,mysql&theme=light">
+        <img alt="Spring Boot, MySQL" src="https://skillicons.dev/icons?i=spring,mysql">
+      </picture>
+      &nbsp; REST APIs
     </td>
   </tr>
   <tr>
     <td><b>Frontend</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css&theme=dark">
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css&theme=light">
+        <img alt="HTML, CSS" src="https://skillicons.dev/icons?i=html,css">
+      </picture>
     </td>
   </tr>
   <tr>
-    <td><b>AI Integration</b></td>
+    <td><b>AI and Vision</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Gemini_API-18181B?style=for-the-badge&logo=googlegemini&logoColor=4285F4" />
-      <img src="https://img.shields.io/badge/OpenCV-18181B?style=for-the-badge&logo=opencv&logoColor=white" />
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=gemini,opencv&theme=dark">
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=gemini,opencv&theme=light">
+        <img alt="Google Gemini API, OpenCV" src="https://skillicons.dev/icons?i=gemini,opencv">
+      </picture>
     </td>
   </tr>
   <tr>
-    <td><b>Developer Tools</b></td>
+    <td><b>Tooling</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=git,github,postman,vscode&theme=dark" />
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,postman&theme=dark">
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,postman&theme=light">
+        <img alt="Git, GitHub, Postman" src="https://skillicons.dev/icons?i=git,github,postman">
+      </picture>
     </td>
   </tr>
 </table>
 
-## Featured Projects
+<br>
 
-### [resQ — A Voice for the Voiceless](https://github.com/K-Kathiresan/resQ-A-Voice-for-the-Voiceless)
+## Selected work
 
-A full-stack platform designed to streamline animal rescue operations by connecting citizens, volunteers and administrators.
+<table>
+  <tr>
+    <td width="60" align="center"><h2>01</h2></td>
+    <td>
+      <h3><a href="https://github.com/K-Kathiresan/resQ-A-Voice-for-the-Voiceless">resQ: A Voice for the Voiceless</a></h3>
+      An animal rescue assistance platform. It covers secure authentication, role-based access, location-based reporting, rescue management and AI-assisted guidance for the person standing in front of an animal that needs help.
+      <br><br>
+      <code>Java</code> &nbsp;<code>Spring Boot</code> &nbsp;<code>MySQL</code> &nbsp;<code>JWT</code> &nbsp;<code>Gemini API</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="60" align="center"><h2>02</h2></td>
+    <td>
+      <h3><a href="https://github.com/K-Kathiresan/multi-modal-evidence-review">Multi-Modal Evidence Review</a></h3>
+      An AI-powered claim verification system, built during HackerRank Orchestrate 2026.
+      <br><br>
+      <code>Python</code> &nbsp;<code>Gemini API</code> &nbsp;<code>OpenCV</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="60" align="center"><h2>03</h2></td>
+    <td>
+      <h3><a href="https://github.com/K-Kathiresan/SkyPulse">SkyPulse</a></h3>
+      A responsive, real-time weather application.
+      <br><br>
+      <code>HTML</code> &nbsp;<code>CSS</code> &nbsp;<code>JavaScript</code> &nbsp;<code>WeatherAPI</code>
+    </td>
+  </tr>
+</table>
 
-- Location-based rescue reporting and rescue status tracking.
-- Secure authentication and role-based access control.
-- AI-assisted emergency guidance using Google Gemini.
+<br>
 
-**Stack:** `Java` `Spring Boot` `MySQL` `JWT` `Gemini API`
+## Milestones
 
----
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <h2>1351</h2>
+      Individual rank<br>
+      <b>HackerRank Orchestrate 2026</b>
+    </td>
+    <td width="50%" align="center">
+      <h2>100+</h2>
+      Problems solved<br>
+      <b><a href="https://leetcode.com/u/K_Kathiresan/">LeetCode</a></b>
+    </td>
+  </tr>
+</table>
 
-### [Multi-Modal Evidence Review](https://github.com/K-Kathiresan/multi-modal-evidence-review)
+<br>
 
-An AI-powered claim verification system developed during HackerRank Orchestrate 2026. Combines image analysis and textual reasoning to produce structured claim assessments.
+## On GitHub
 
-**Stack:** `Python` `Gemini API` `OpenCV`
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=K-Kathiresan&show_icons=true&hide_border=true&theme=transparent&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&include_all_commits=true&count_private=true">
+        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=K-Kathiresan&show_icons=true&hide_border=true&theme=transparent&title_color=0969da&text_color=24292f&icon_color=0969da&include_all_commits=true&count_private=true">
+        <img alt="GitHub statistics for K-Kathiresan" src="https://github-readme-stats.vercel.app/api?username=K-Kathiresan&show_icons=true&hide_border=true&theme=transparent&include_all_commits=true&count_private=true">
+      </picture>
+    </td>
+    <td width="50%" align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=K-Kathiresan&layout=compact&hide_border=true&theme=transparent&title_color=58a6ff&text_color=c9d1d9&langs_count=6">
+        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=K-Kathiresan&layout=compact&hide_border=true&theme=transparent&title_color=0969da&text_color=24292f&langs_count=6">
+        <img alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=K-Kathiresan&layout=compact&hide_border=true&theme=transparent&langs_count=6">
+      </picture>
+    </td>
+  </tr>
+</table>
 
----
+<br>
 
-### [SkyPulse — Weather Application](https://github.com/K-Kathiresan/SkyPulse)
+<div align="center">
 
-A responsive weather application featuring real-time weather data, location-based search and a clean, interactive interface.
+### Get in touch
 
-**Stack:** `HTML5` `CSS3` `JavaScript` `Weather API`
+<a href="mailto:kathiresankandan29@gmail.com">kathiresankandan29@gmail.com</a>
+&nbsp;·&nbsp;
+<a href="https://linkedin.com/in/kathiresan-k-05047a2b2">LinkedIn</a>
+&nbsp;·&nbsp;
+<a href="https://leetcode.com/u/K_Kathiresan/">LeetCode</a>
 
-## Problem Solving & Achievements
+<br>
 
-- **Rank 1351** — HackerRank Orchestrate 2026 (Individual).
-- **100+ problems solved** on LeetCode.
-- Continuously strengthening my understanding of Data Structures and Algorithms.
-
-## GitHub Activity
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=K-Kathiresan&show_icons=true&hide_border=true&theme=transparent&title_color=58A6FF&icon_color=58A6FF" />
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=K-Kathiresan&layout=compact&hide_border=true&theme=transparent&title_color=58A6FF" />
-</p>
-
-<p align="center">
-  <img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=K-Kathiresan&theme=github-compact&hide_border=true&area=true&hide_title=true" />
-</p>
-
----
-
-<p align="center">
-  <sub>Always open to learning, collaboration and meaningful software projects.</sub>
-</p>
+</div>
