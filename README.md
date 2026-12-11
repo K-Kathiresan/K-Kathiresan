@@ -5,7 +5,12 @@
 
 I'm a Computer Science undergraduate at Saveetha Engineering College, graduating in 2027. I enjoy building software that solves real-world problems, with a particular interest in backend development and AI-powered applications.
 
-[LinkedIn](https://linkedin.com/in/kathiresan-k-05047a2b2) · [LeetCode](https://leetcode.com/u/K_Kathiresan/) · [Email](mailto:kathiresankandan29@gmail.com)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/kathiresan-k-05047a2b2)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/u/K_Kathiresan/)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:kathiresankandan29@gmail.com)
+
+
 
 ---
 
