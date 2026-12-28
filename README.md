@@ -116,6 +116,15 @@ My interests span software development, with a particular focus on Java, Spring 
   <tr>
     <td width="60" align="center"><h2>01</h2></td>
     <td>
+      <h3><a href="https://github.com/K-Kathiresan/PrepPilot">PrepPilot</a></h3>
+      An AI-powered placement preparation platform that helps students understand where they stand, identify what they need to learn, explore company-specific recruitment processes and practise interviews with personalized feedback.
+      <br><br>
+      <code>Python</code> &nbsp;<code>FastAPI</code> &nbsp;<code>React</code> &nbsp;<code>TypeScript</code> &nbsp;<code>MySQL</code> &nbsp;<code>Gemini API</code> &nbsp;<code>Tavily API</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="60" align="center"><h2>02</h2></td>
+    <td>
       <h3><a href="https://github.com/K-Kathiresan/resQ-A-Voice-for-the-Voiceless">resQ: A Voice for the Voiceless</a></h3>
       An animal rescue assistance platform. It covers secure authentication, role-based access, location-based reporting, rescue management and AI-assisted guidance for the person standing in front of an animal that needs help.
       <br><br>
@@ -123,7 +132,7 @@ My interests span software development, with a particular focus on Java, Spring 
     </td>
   </tr>
   <tr>
-    <td width="60" align="center"><h2>02</h2></td>
+    <td width="60" align="center"><h2>03</h2></td>
     <td>
       <h3><a href="https://github.com/K-Kathiresan/multi-modal-evidence-review">Multi-Modal Evidence Review</a></h3>
       An AI-powered claim verification system, built during HackerRank Orchestrate 2026.
@@ -132,7 +141,7 @@ My interests span software development, with a particular focus on Java, Spring 
     </td>
   </tr>
   <tr>
-    <td width="60" align="center"><h2>03</h2></td>
+    <td width="60" align="center"><h2>04</h2></td>
     <td>
       <h3><a href="https://github.com/K-Kathiresan/SkyPulse">SkyPulse</a></h3>
       A responsive, real-time weather application.
